@@ -18,7 +18,6 @@ I build and run production systems: reliable, reproducible, and cost-aware.
 
 ![Metrics](metrics.svg)
 
-![Contribution snake](https://raw.githubusercontent.com/liyihang866/liyihang866/output/github-contribution-grid-snake.svg)
 
 ---
 
