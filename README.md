@@ -16,7 +16,9 @@ I build and run production systems: reliable, reproducible, and cost-aware.
 
 ## GitHub stats
 
-![Metrics](metrics.svg)
+<p align="center">
+  <a href="https://github.com/stats-organization/github-stats-extended"><img src="https://github-stats-extended.vercel.app/api?username=liyihang866&show_icons=true&include_all_commits=true" alt="liyihang's GitHub stats" /></a>
+</p>
 
 
 ---
