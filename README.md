@@ -4,10 +4,6 @@
 
 Senior DevOps, SRE & Full-Stack Engineer and open-source contributor.
 
-I build and run production systems: reliable, reproducible, and cost-aware.
-
-- 🔭 I'm currently working on production infrastructure — reliability, monitoring, and automation
-
 ---
 
 ## Skills
