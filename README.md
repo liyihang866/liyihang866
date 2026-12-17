@@ -1,8 +1,12 @@
-<img src="banner-pixel-soft-space-final-v3.png" alt="Hi there! 👋 I'm liyihang — Senior DevOps Engineer and open-source contributor" />
+<img src="banner-pixel-soft-space-yihang-li.png" alt="Hi there! 👋 I'm Yihang Li — Senior DevOps Engineer and open-source contributor" />
 
-# Hi there, I'm liyihang 👋
+# Hi there, I'm Yihang Li 👋
 
 Senior DevOps, SRE & Full-Stack Engineer and open-source contributor.
+
+I build and run production systems: reliable, reproducible, and cost-aware.
+
+- 🔭 I'm currently working on production infrastructure — reliability, monitoring, and automation
 
 ---
 
@@ -12,7 +16,12 @@ Senior DevOps, SRE & Full-Stack Engineer and open-source contributor.
 
 ## GitHub stats
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg"><img src="./assets/stats-light.svg" alt="liyihang's GitHub stats" width="100%"></picture></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark.svg">
+    <img src="./assets/stats-light.svg" alt="Yihang Li's GitHub stats" width="100%">
+  </picture>
+</p>
 
 
 ---
